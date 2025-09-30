@@ -762,7 +762,7 @@ We welcome contributions to improve RAPITELMON! Please see our contributing guid
 
 ```bash
 # 1. Fork and clone
-git clone https://github.com/yourusername/RAPITELMON.git
+git clone https://github.com/homaei/RAPITELMON.git
 cd RAPITELMON
 
 # 2. Create development environment
