@@ -1,0 +1,19 @@
+{
+  "users": {
+    "798926067": {
+      "user_id": "798926067",
+      "username": "admin",
+      "role": "administrator",
+      "permissions": [
+        "all"
+      ],
+      "created_at": "2025-09-29T14:56:29.678581",
+      "last_login": null,
+      "is_active": true,
+      "login_count": 0,
+      "telegram_id": 798926067
+    }
+  },
+  "last_updated": "2025-09-29T14:56:29.678587",
+  "version": "1.0"
+}
